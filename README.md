@@ -1,40 +1,101 @@
-# Hi, I'm Kushal 👋
+# Hi there 👋, I'm Kushal Garg
 
-**Backend & distributed systems engineer.** I work with C++17, Apache Kafka, PostgreSQL and Linux.
+### Backend Engineer | Distributed Systems | C++ · Kafka · PostgreSQL
 
-I build systems that have to keep working when parts of them fail. At Vehant Technologies I own four production services. One of them is a C++17 distributed transaction scheduler used for airport security screening at several Indian airports.
+I'm a Software Development Engineer at **Vehant Technologies**. I build and own production distributed systems in **C++17**, running on **Apache Kafka** and **PostgreSQL**. One of them is a transaction scheduler used for airport security screening across multiple Indian airports.
 
-## What I work on
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-garg-238051234/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://kushal-portfolio-website.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kushalg.dev@gmail.com)
+![Location](https://img.shields.io/badge/Based_in-Noida%2C_India-555?style=flat)
 
-- **Distributed scheduling over Kafka.** Edge schedulers route live transactions to operators with round-robin and priority load balancing, and spill overflow to a central tier. The system has crash recovery, heartbeats and a 13-state transaction lifecycle.
-- **Reliable messaging.** I built the librdkafka layer that all four services share. It gives at-least-once delivery with a transactional outbox and deduplication by ID, and uses versioned payloads for safe rollouts.
-- **Performance and debugging.** I cut Kafka offset-commit latency from 14 s to 80 ms under burst load. I tracked down a thread-pool starvation deadlock with GDB, Valgrind and ASan.
+> [!NOTE]
+> **Now:** Owning 4 production services at Vehant · Contributing to [librdkafka](https://github.com/confluentinc/librdkafka), the C/C++ client for Kafka
 
-## Featured project
+---
 
-### [Outpost](https://github.com/kush300304/Outpost): a fault-tolerant edge/origin system in C++17
+## 🚀 What I Work On
 
-A CDN-style system of four C++17 services: a router, caching edges, a write API and a KV store. They're built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log.
+* ⚙️ A distributed transaction scheduler, with edge and central tiers connected over Kafka
+* 📨 KafkaSession, the librdkafka messaging layer shared by four services
+* 🛡️ Crash recovery and at-least-once delivery
+* ⚡ PostgreSQL performance and async pipelines
+* 🔧 Legacy C++ modernisation (CentOS → Ubuntu, GTKmm 2.4 → 4)
+* 📷 Dual-view imaging from two synchronised detector boards
 
-- **0 of 3,448** acknowledged writes lost in chaos tests that kill storage, the write API and an edge mid-replay
-- **14× lower write p50** (113.9 → 7.9 ms) with WAL group commit, while every write is still fsync'd
-- **Cache-hit p50 from 44 ms to 1 ms** after finding a Nagle's-algorithm stall (`TCP_NODELAY`)
-- **160+ tests** run clean under ASan, UBSan and TSan in CI
+---
 
-## Open source
+## 💼 Experience
 
-- **[librdkafka](https://github.com/confluentinc/librdkafka/pull/5701)**: a fix for an outdated offset lookup that could undo a consumer `seek()` and silently skip messages *(in review)*
+**Software Development Engineer @ Vehant Technologies** · Jul 2025 – Present · Noida
 
-## Toolbox
+* Built and own a **production C++17 distributed transaction scheduler** with round-robin and priority load balancing over Kafka
+* Cut Kafka offset-commit latency from **14 s to 80 ms** under burst load by switching to a health-checked PostgreSQL pool and an async queue
+* Sped up a report query from **over 10 s to under 120 ms**
+* Made delivery **at-least-once** with a transactional outbox and ID-based deduplication, and added versioned payloads for safe rollouts
+* Fixed a **thread-pool starvation deadlock** that hung workstations, plus shutdown races, using GDB, Valgrind and ASan
+* Delivered **100+ tracked features and fixes** across 3 products in 6 months; I own **4 production services**
 
-C++17 (STL, RAII, templates, multithreading) · C · Python · SQL<br>
-Apache Kafka (librdkafka) · ZooKeeper · PostgreSQL · Docker · Linux · CMake<br>
-GoogleTest · k6 · GDB · Valgrind · sanitizers · GitHub Actions
+<details>
+<summary>Internship and education</summary>
 
-## Problem solving
+<br>
 
-LeetCode **Knight** (top 7%) · Codeforces **Specialist** · 1,700+ problems solved
+| Where | Role | Period |
+| --- | --- | --- |
+| Vehant Technologies, Noida | Software Development Engineer | Jul 2025 – Present |
+| Vehant Technologies, Noida | SDE Intern: XML config APIs, XML → PostgreSQL migration, cppcheck fixes across 50+ classes | Jan 2025 – Jun 2025 |
+| Jaypee Institute of Information Technology, Noida | B.Tech, Computer Science and Engineering (CGPA 8.5/10) | 2021 – 2025 |
 
-## Find me
+</details>
 
-[LinkedIn](https://www.linkedin.com/in/kushal-garg-238051234/) · [Portfolio](https://kushal-portfolio-website.vercel.app/) · [LeetCode](https://leetcode.com/u/Kushal_Garg/) · [Codeforces](https://codeforces.com/profile/kushaldev) · kushalg.dev@gmail.com
+---
+
+## 🔭 Featured Work
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four C++17 services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 3,448** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
+| [librdkafka #5701](https://github.com/confluentinc/librdkafka/pull/5701) | A fix for an outdated offset lookup that could undo a consumer `seek()` and silently skip messages, with a mock-cluster regression test | 🟡 In review |
+
+---
+
+## 🛠 Tech Stack
+
+[![Tech stack](https://skillicons.dev/icons?i=cpp,c,py,kafka,postgres,docker,linux,cmake,git,githubactions)](https://skillicons.dev)
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | C++17 (STL, RAII, templates, move semantics, multithreading) · C · Python · SQL |
+| **Backend** | Apache Kafka (librdkafka) · ZooKeeper · PostgreSQL · Microservices · Event-driven architecture · REST APIs |
+| **Distributed systems** | Load balancing · Consistent hashing · Caching · Rate limiting · Circuit breakers · Write-ahead logging · Idempotency |
+| **Tools and testing** | Linux · Docker · CMake · Git · GitHub Actions · GoogleTest · k6 · GDB · Valgrind · Sanitizers |
+| **AI-assisted development** | Agentic coding with self-hosted LLMs and MCP servers · LLM-driven code audits |
+
+---
+
+## 🧠 Interests
+
+* Distributed systems and fault tolerance
+* Low-latency C++ and performance engineering
+* Messaging and event streaming
+* Storage and database internals
+* Chaos and load testing
+
+---
+
+## 🏆 Competitive Programming
+
+* **LeetCode Knight** (top 7%) · **Codeforces Specialist**
+* **1,700+** problems solved across platforms
+* Amazon ML Summer School 2024 (top 3,000 nationwide)
+
+<p align="left">
+  <a href="https://leetcode.com/u/Kushal_Garg/"><img src="https://img.shields.io/badge/LeetCode-Kushal__Garg-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/kushaldev"><img src="https://img.shields.io/badge/Codeforces-kushaldev-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://codolio.com/profile/owFxetQr"><img src="https://img.shields.io/badge/All_platforms-Codolio-555555?style=for-the-badge" /></a>
+</p>
+
+---
+
+<sub>Happy to talk about distributed systems, Kafka and low-latency C++. Reach out on LinkedIn or by email.</sub>
