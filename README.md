@@ -1,8 +1,8 @@
 # Hi there 👋, I'm Kushal Garg
 
-### Backend Engineer | Distributed Systems | C++ · Kafka · PostgreSQL
+### Backend Engineer | Distributed Systems · Microservices · Kafka · PostgreSQL
 
-I'm a Software Development Engineer at **Vehant Technologies**. I build and own production distributed systems in **C++17**, running on **Apache Kafka** and **PostgreSQL**. One of them is a transaction scheduler used for airport security screening across multiple Indian airports.
+I'm a Software Development Engineer at **Vehant Technologies**. I build and own production distributed systems and event-driven microservices on **Apache Kafka** and **PostgreSQL**. One of them is a transaction scheduler used for airport security screening across multiple Indian airports.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-garg-238051234/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://kushal-portfolio-website.vercel.app/)
@@ -20,7 +20,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 * 📨 KafkaSession, the librdkafka messaging layer shared by four services
 * 🛡️ Crash recovery and at-least-once delivery
 * ⚡ PostgreSQL performance and async pipelines
-* 🔧 Legacy C++ modernisation (CentOS → Ubuntu, GTKmm 2.4 → 4)
+* 🔧 Legacy platform modernisation (CentOS → Ubuntu, GTKmm 2.4 → 4)
 * 📷 Dual-view imaging from two synchronised detector boards
 
 ---
@@ -29,7 +29,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 **Software Development Engineer @ Vehant Technologies** · Jul 2025 – Present · Noida
 
-* Built and own a **production C++17 distributed transaction scheduler** with round-robin and priority load balancing over Kafka
+* Built and own a production **distributed transaction scheduler** (C++17) with round-robin and priority load balancing over Kafka
 * Cut Kafka offset-commit latency from **14 s to 80 ms** under burst load by switching to a health-checked PostgreSQL pool and an async queue
 * Sped up a report query from **over 10 s to under 120 ms**
 * Made delivery **at-least-once** with a transactional outbox and ID-based deduplication, and added versioned payloads for safe rollouts
@@ -55,7 +55,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four C++17 services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 2,834** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
+| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 2,834** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
 | [AgriLink](https://github.com/kush300304/AgriLink) | A farmer-to-buyer marketplace in Node.js, Express and MongoDB. It shows each buyer a fair-price estimate built from the crop's minimum support price plus distance-based logistics. JWT cookie auth, a shared service layer, and Jest + Supertest tests on an in-memory MongoDB, run in CI | 🟢 Complete |
 
 ---
@@ -73,12 +73,12 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 ## 🛠 Tech Stack
 
-[![Tech stack](https://skillicons.dev/icons?i=cpp,c,py,kafka,postgres,docker,linux,cmake,git,githubactions)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=kafka,postgres,docker,linux,py,cpp,git,githubactions)](https://skillicons.dev)
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | C++17 (STL, RAII, templates, move semantics, multithreading) · C · Python · SQL |
-| **Backend** | Apache Kafka (librdkafka) · ZooKeeper · PostgreSQL · Microservices · Event-driven architecture · REST APIs |
+| **Languages** | C++17 · Python · SQL · C |
+| **Backend** | Apache Kafka (librdkafka) · Microservices · Event-driven architecture · PostgreSQL · REST APIs · ZooKeeper |
 | **Distributed systems** | Load balancing · Consistent hashing · Caching · Rate limiting · Circuit breakers · Write-ahead logging · Idempotency |
 | **Tools and testing** | Linux · Docker · CMake · Git · GitHub Actions · GoogleTest · k6 · GDB · Valgrind · Sanitizers |
 | **AI-assisted development** | Agentic coding with self-hosted LLMs and MCP servers · LLM-driven code audits |
@@ -88,7 +88,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 ## 🧠 Interests
 
 * Distributed systems and fault tolerance
-* Low-latency C++ and performance engineering
+* Performance engineering and low-latency systems
 * Messaging and event streaming
 * Storage and database internals
 * Chaos and load testing
@@ -109,4 +109,4 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 ---
 
-<sub>Happy to talk about distributed systems, Kafka and low-latency C++. Reach out on LinkedIn or by email.</sub>
+<sub>Happy to talk about distributed systems, microservices and Kafka. Reach out on LinkedIn or by email.</sub>
