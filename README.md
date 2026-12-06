@@ -1,8 +1,8 @@
 # Hi there 👋, I'm Kushal Garg
 
-### Backend Engineer | Distributed Systems · Microservices · Kafka · PostgreSQL
+### Backend Engineer | Distributed Systems · Microservices · Kafka · C++ · PostgreSQL
 
-I'm a Software Development Engineer at **Vehant Technologies**. I build and own production distributed systems and event-driven microservices on **Apache Kafka** and **PostgreSQL**. One of them is a transaction scheduler used for airport security screening across multiple Indian airports.
+I'm a Software Development Engineer at **Vehant Technologies**. I build and own production distributed systems and event-driven microservices, written in **C++17** on **Apache Kafka** and **PostgreSQL**. One of them is a transaction scheduler used for airport security screening across multiple Indian airports.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-garg-238051234/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://kushal-portfolio-website.vercel.app/)
@@ -11,6 +11,8 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 > [!NOTE]
 > **Now:** Owning 4 production services at Vehant · Contributing fixes to [librdkafka](https://github.com/confluentinc/librdkafka), [RocksDB](https://github.com/meta/rocksdb) and [Apache Traffic Server](https://github.com/apache/trafficserver)
+>
+> **Learning:** Go, for building cloud-native backend services
 
 ---
 
@@ -55,7 +57,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 2,834** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
+| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four C++17 services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 2,834** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
 | [AgriLink](https://github.com/kush300304/AgriLink) | A farmer-to-buyer marketplace in Node.js, Express and MongoDB. It shows each buyer a fair-price estimate built from the crop's minimum support price plus distance-based logistics. JWT cookie auth, a shared service layer, and Jest + Supertest tests on an in-memory MongoDB, run in CI | 🟢 Complete |
 
 ---
@@ -73,11 +75,11 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 ## 🛠 Tech Stack
 
-[![Tech stack](https://skillicons.dev/icons?i=kafka,postgres,docker,linux,py,cpp,git,githubactions)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=kafka,cpp,postgres,docker,linux,py,git,githubactions)](https://skillicons.dev)
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | C++17 · Python · SQL · C |
+| **Languages** | C++17 (STL, multithreading, RAII) · Python · SQL · C |
 | **Backend** | Apache Kafka (librdkafka) · Microservices · Event-driven architecture · PostgreSQL · REST APIs · ZooKeeper |
 | **Distributed systems** | Load balancing · Consistent hashing · Caching · Rate limiting · Circuit breakers · Write-ahead logging · Idempotency |
 | **Tools and testing** | Linux · Docker · CMake · Git · GitHub Actions · GoogleTest · k6 · GDB · Valgrind · Sanitizers |
