@@ -10,7 +10,7 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 ![Location](https://img.shields.io/badge/Based_in-Noida%2C_India-555?style=flat)
 
 > [!NOTE]
-> **Now:** Owning 4 production services at Vehant · Contributing to [librdkafka](https://github.com/confluentinc/librdkafka), the C/C++ client for Kafka
+> **Now:** Owning 4 production services at Vehant · Contributing fixes to [librdkafka](https://github.com/confluentinc/librdkafka), [RocksDB](https://github.com/meta/rocksdb) and [Apache Traffic Server](https://github.com/apache/trafficserver)
 
 ---
 
@@ -55,8 +55,19 @@ I'm a Software Development Engineer at **Vehant Technologies**. I build and own 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four C++17 services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 3,448** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
-| [librdkafka #5701](https://github.com/confluentinc/librdkafka/pull/5701) | A fix for an outdated offset lookup that could undo a consumer `seek()` and silently skip messages, with a mock-cluster regression test | 🟡 In review |
+| [Outpost](https://github.com/kush300304/Outpost) | A fault-tolerant, CDN-style edge/origin system. Four C++17 services built on hand-written consistent hashing, an LRU cache, a token bucket, a circuit breaker and a write-ahead log. Chaos tests lost **0 of 2,834** acknowledged writes, WAL group commit cut write p50 **14×**, and **160+ tests** run clean under ASan, UBSan and TSan | 🟢 Complete |
+| [AgriLink](https://github.com/kush300304/AgriLink) | A farmer-to-buyer marketplace in Node.js, Express and MongoDB. It shows each buyer a fair-price estimate built from the crop's minimum support price plus distance-based logistics. JWT cookie auth, a shared service layer, and Jest + Supertest tests on an in-memory MongoDB, run in CI | 🟢 Complete |
+
+---
+
+## 🤝 Open-Source Contributions
+
+| Project | Pull request | Status |
+| --- | --- | --- |
+| [librdkafka](https://github.com/confluentinc/librdkafka) | [#5701](https://github.com/confluentinc/librdkafka/pull/5701): stop an outdated offset lookup from undoing a consumer `seek()` and silently skipping messages, with a mock-cluster regression test | 🟡 In review |
+| [librdkafka](https://github.com/confluentinc/librdkafka) | [#5704](https://github.com/confluentinc/librdkafka/pull/5704): keep refreshing the OIDC token when the error string is empty | 🟡 In review |
+| [RocksDB](https://github.com/meta/rocksdb) | [#15892](https://github.com/meta/rocksdb/pull/15892): fix `CreateColumnFamilyWithImport()` leaving the column family behind | 🟡 In review |
+| [Apache Traffic Server](https://github.com/apache/trafficserver) | [#14288](https://github.com/apache/trafficserver/pull/14288): make the `TSSystemState` flags atomic | 🟡 In review |
 
 ---
 
